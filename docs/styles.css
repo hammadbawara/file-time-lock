@@ -247,6 +247,18 @@ h2 {
   padding: 1.25rem;
 }
 
+.feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 10px;
+  background-color: var(--surface-alt);
+  font-size: 1.35rem;
+  margin-bottom: 0.75rem;
+}
+
 .card h3 {
   margin: 0 0 0.45rem;
   font-size: 1.1rem;

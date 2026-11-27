@@ -44,20 +44,19 @@ Unlike simple file lockers that rely on the device clock—which can be bypassed
 
 ## Key Features
 
-- **Precise Timed File Locking** — Lock individual files for an exact duration or until a scheduled date and time.
-- **Anti-Tamper Internet Time Sync** — Syncs with online time servers so changing the Android system clock cannot bypass an active lock.
-- **Automatic Unlocking** — Locked files automatically become accessible again as soon as the scheduled time expires.
-- **Supports All Major File Types** — Lock **photos, videos, audio recordings, and documents** in one place.
-- **Modern Material 3 Design** — Clean, intuitive Android UI built with Material 3 principles.
-- **Smart File Organization & Sorting** — Easily browse and sort locked files by **name, size, unlock time, or date added**.
+- ⏱️ **Precise Timed File Locking** — Lock individual files for an exact duration or until a scheduled date and time.
+- 🌐 **Anti-Tamper Internet Time Sync** — Syncs with online time servers so changing the Android system clock cannot bypass an active lock.
+- 🔓 **Automatic Unlocking** — Locked files automatically become accessible again as soon as the scheduled time expires.
+- 📁 **Lock Any File** — Lock any file on your device, including photos, videos, audio recordings, documents, archives, and more.
+- 🗂️ **Smart File Organization & Sorting** — Easily browse and sort locked files by **name, size, unlock time, or date added**.
 
 ---
 
 ## Screenshots
 
-| Home & Locked Files | Set Lock Duration | File Organization & Sorting | Material 3 Experience |
+| Home & Locked Files | Set Lock Duration | File Organization & Sorting | Automatic Unlock Details |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/assets/screenshots/1.png" alt="File Time Lock main screen showing locked files" width="210" /> | <img src="docs/assets/screenshots/2.png" alt="File Time Lock timer setup screen to lock files for a specific duration" width="210" /> | <img src="docs/assets/screenshots/3.png" alt="File Time Lock sorting and file management options" width="210" /> | <img src="docs/assets/screenshots/4.png" alt="File Time Lock Material 3 interface and automatic unlock details" width="210" /> |
+| <img src="docs/assets/screenshots/1.png" alt="File Time Lock main screen showing locked files" width="210" /> | <img src="docs/assets/screenshots/2.png" alt="File Time Lock timer setup screen to lock files for a specific duration" width="210" /> | <img src="docs/assets/screenshots/3.png" alt="File Time Lock sorting and file management options" width="210" /> | <img src="docs/assets/screenshots/4.png" alt="File Time Lock interface and automatic unlock details" width="210" /> |
 
 ---
 
@@ -75,7 +74,7 @@ Unlike simple file lockers that rely on the device clock—which can be bypassed
 No. File Time Lock synchronizes with internet time servers to verify the real current time, preventing device clock manipulation.
 
 ### What types of files can I lock?
-You can lock **videos, audio files, photos, and documents** on Android 8.0 (API 26) and higher.
+You can lock **any file** on your device—including photos, videos, audio files, documents, and more—on Android 8.0 (API 26) and higher.
 
 ### Do files unlock automatically when the timer ends?
 Yes. Once the configured lock period lapses, File Time Lock automatically unlocks your file for uninterrupted access.

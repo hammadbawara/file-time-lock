@@ -10,7 +10,7 @@
   <a href="https://hammadbawara.github.io/file-time-lock/">เว็บไซต์ทางการ</a>
 </p>
 
-![File Time Lock](../assets/feature-graphic.png)
+![File Time Lock](../docs/assets/feature-graphic.png)
 
 ## ภาพรวม
 
@@ -33,7 +33,7 @@
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="../assets/screenshots/1.png" alt="ภาพหน้าจอ File Time Lock 1" width="200" /> | <img src="../assets/screenshots/2.png" alt="ภาพหน้าจอ File Time Lock 2" width="200" /> | <img src="../assets/screenshots/3.png" alt="ภาพหน้าจอ File Time Lock 3" width="200" /> | <img src="../assets/screenshots/4.png" alt="ภาพหน้าจอ File Time Lock 4" width="200" /> |
+| <img src="../docs/assets/screenshots/1.png" alt="ภาพหน้าจอ File Time Lock 1" width="200" /> | <img src="../docs/assets/screenshots/2.png" alt="ภาพหน้าจอ File Time Lock 2" width="200" /> | <img src="../docs/assets/screenshots/3.png" alt="ภาพหน้าจอ File Time Lock 3" width="200" /> | <img src="../docs/assets/screenshots/4.png" alt="ภาพหน้าจอ File Time Lock 4" width="200" /> |
 
 ## ลิงก์
 

@@ -12,7 +12,7 @@
   <a href="https://hammadbawara.github.io/file-time-lock/">الموقع الرسمي</a>
 </p>
 
-![File Time Lock](../assets/feature-graphic.png)
+![File Time Lock](../docs/assets/feature-graphic.png)
 
 ## نظرة عامة
 
@@ -35,7 +35,7 @@
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="../assets/screenshots/1.png" alt="شاشة قفل وقت الملف 1" width="200" /> | <img src="../assets/screenshots/2.png" alt="شاشة قفل وقت الملف 2" width="200" /> | <img src="../assets/screenshots/3.png" alt="شاشة قفل وقت الملف 3" width="200" /> | <img src="../assets/screenshots/4.png" alt="شاشة قفل وقت الملف 4" width="200" /> |
+| <img src="../docs/assets/screenshots/1.png" alt="شاشة قفل وقت الملف 1" width="200" /> | <img src="../docs/assets/screenshots/2.png" alt="شاشة قفل وقت الملف 2" width="200" /> | <img src="../docs/assets/screenshots/3.png" alt="شاشة قفل وقت الملف 3" width="200" /> | <img src="../docs/assets/screenshots/4.png" alt="شاشة قفل وقت الملف 4" width="200" /> |
 
 ## الروابط
 

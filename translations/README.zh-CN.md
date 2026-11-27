@@ -10,7 +10,7 @@
   <a href="https://hammadbawara.github.io/file-time-lock/">官方网站</a>
 </p>
 
-![File Time Lock](../assets/feature-graphic.png)
+![File Time Lock](../docs/assets/feature-graphic.png)
 
 ## 应用简介
 
@@ -33,7 +33,7 @@
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="../assets/screenshots/1.png" alt="文件时间锁定截图 1" width="200" /> | <img src="../assets/screenshots/2.png" alt="文件时间锁定截图 2" width="200" /> | <img src="../assets/screenshots/3.png" alt="文件时间锁定截图 3" width="200" /> | <img src="../assets/screenshots/4.png" alt="文件时间锁定截图 4" width="200" /> |
+| <img src="../docs/assets/screenshots/1.png" alt="文件时间锁定截图 1" width="200" /> | <img src="../docs/assets/screenshots/2.png" alt="文件时间锁定截图 2" width="200" /> | <img src="../docs/assets/screenshots/3.png" alt="文件时间锁定截图 3" width="200" /> | <img src="../docs/assets/screenshots/4.png" alt="文件时间锁定截图 4" width="200" /> |
 
 ## 相关链接
 

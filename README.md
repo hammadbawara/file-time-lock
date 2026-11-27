@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.png" alt="File Time Lock Android App Icon" width="120" height="120" />
+  <img src="docs/assets/icon.png" alt="File Time Lock Android App Icon" width="120" height="120" />
   <h1>File Time Lock — Timed File & Media Locker for Android</h1>
   <p>
     <strong>Lock photos, videos, audio files, and documents for a specified duration with anti-tamper internet time synchronization.</strong>
@@ -25,7 +25,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/feature-graphic.png" alt="File Time Lock — Protect Files with Precision" width="100%" />
+  <img src="docs/assets/feature-graphic.png" alt="File Time Lock — Protect Files with Precision" width="100%" />
 </p>
 
 > **Note:** This is the official showcase, documentation, and support repository for **File Time Lock**. The Android application source code is proprietary and maintained in a private repository.
@@ -57,7 +57,7 @@ Unlike simple file lockers that rely on the device clock—which can be bypassed
 
 | Home & Locked Files | Set Lock Duration | File Organization & Sorting | Material 3 Experience |
 | :---: | :---: | :---: | :---: |
-| <img src="assets/screenshots/1.png" alt="File Time Lock main screen showing locked files" width="210" /> | <img src="assets/screenshots/2.png" alt="File Time Lock timer setup screen to lock files for a specific duration" width="210" /> | <img src="assets/screenshots/3.png" alt="File Time Lock sorting and file management options" width="210" /> | <img src="assets/screenshots/4.png" alt="File Time Lock Material 3 interface and automatic unlock details" width="210" /> |
+| <img src="docs/assets/screenshots/1.png" alt="File Time Lock main screen showing locked files" width="210" /> | <img src="docs/assets/screenshots/2.png" alt="File Time Lock timer setup screen to lock files for a specific duration" width="210" /> | <img src="docs/assets/screenshots/3.png" alt="File Time Lock sorting and file management options" width="210" /> | <img src="docs/assets/screenshots/4.png" alt="File Time Lock Material 3 interface and automatic unlock details" width="210" /> |
 
 ---
 

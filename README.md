@@ -11,7 +11,7 @@
     <a href="https://hammadbawara.github.io/file-time-lock/">
       <img src="https://img.shields.io/badge/Website-Official_Landing_Page-0B57D0?style=for-the-badge&logo=google-chrome&logoColor=white" alt="File Time Lock Official Landing Page" />
     </a>
-    <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+ Supported" />
+    <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android App" />
   </p>
   <p>
     🌐 <strong>Languages:</strong>
@@ -74,7 +74,7 @@ Unlike simple file lockers that rely on the device clock—which can be bypassed
 No. File Time Lock synchronizes with internet time servers to verify the real current time, preventing device clock manipulation.
 
 ### What types of files can I lock?
-You can lock **any file** on your device—including photos, videos, audio files, documents, and more—on Android 8.0 (API 26) and higher.
+You can lock **any file** on your device—including photos, videos, audio files, documents, and more.
 
 ### Do files unlock automatically when the timer ends?
 Yes. Once the configured lock period lapses, File Time Lock automatically unlocks your file for uninterrupted access.
@@ -91,7 +91,7 @@ Download the official app directly from Google Play:
 | :--- | :--- |
 | **App Name** | File Time Lock |
 | **Package ID** | `com.hz_apps.filetimelock` |
-| **Platform** | Android 8.0+ |
+| **Platform** | Android |
 | **Google Play** | [Download on Google Play](https://play.google.com/store/apps/details?id=com.hz_apps.filetimelock) |
 | **Official Page** | [https://hammadbawara.github.io/file-time-lock/](https://hammadbawara.github.io/file-time-lock/) |
 | **Privacy Policy** | [View Privacy Policy](https://hammadbawara.github.io/HZ-Apps-Site/privacy-policy) |

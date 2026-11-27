@@ -6,12 +6,12 @@
   </p>
   <p>
     <a href="https://play.google.com/store/apps/details?id=com.hz_apps.filetimelock">
-      <img src="https://img.shields.io/badge/Google_Play-Download_File_Time_Lock-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get File Time Lock on Google Play" />
+      <img src="docs/assets/badge-google-play.svg" alt="Get File Time Lock on Google Play" />
     </a>
     <a href="https://hammadbawara.github.io/file-time-lock/">
-      <img src="https://img.shields.io/badge/Website-Official_Landing_Page-0B57D0?style=for-the-badge&logo=google-chrome&logoColor=white" alt="File Time Lock Official Landing Page" />
+      <img src="docs/assets/badge-website.svg" alt="File Time Lock Official Landing Page" />
     </a>
-    <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android App" />
+    <img src="docs/assets/badge-android.svg" alt="Android App" />
   </p>
   <p>
     🌐 <strong>Languages:</strong>
